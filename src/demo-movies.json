@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1001,
+    "title": "سفر به ستاره‌ها",
+    "original_title": "Journey to the Stars",
+    "overview": "یک فیلم نمونه برای تست قالب پست. این متن از یک فیلم واقعی نیست و فقط برای نمایش کارکرد ربات است.",
+    "release_date": "2026-12-25",
+    "vote_average": 7.8,
+    "poster_path": null
+  },
+  {
+    "id": 1002,
+    "title": "شهر بی‌صدا",
+    "original_title": "The Silent City",
+    "overview": "فیلم نمونه دوم با خلاصه کوتاه فارسی برای بررسی چیدمان متن و تاریخ.",
+    "release_date": "2026-12-20",
+    "vote_average": 6.4,
+    "poster_path": null
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "movie-channel-bot",
+  "version": "1.0.0",
+  "description": "Telegram channel bot that posts the latest movies from TMDB",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "dry-run": "node src/index.js --once --dry-run",
+    "demo": "node src/index.js --once --dry-run --demo",
+    "beauty": "node src/beauty-news.js",
+    "beauty:dry-run": "node src/beauty-news.js --dry-run",
+    "product": "node src/product-posts.js",
+    "product:dry-run": "node src/product-posts.js --dry-run",
+    "schedule": "node src/scheduler.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "svix": "1.99.1"
+  }
+}
