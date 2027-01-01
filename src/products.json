@@ -1,92 +1,167 @@
 [
   {
-    "name": "ادو تویلت مردانه پلیس مدل Original حجم ۱۰۰ میلی‌لیتر",
+    "name": "شامپو آرگان و کراتین بیوکسین سبز",
+    "category": "مراقبت از مو",
+    "priceToman": 990000,
+    "seller": "چشمک کازمتیک",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "تهران، خیابان رجایی جنوب، ۱۳ آبان، خیابان جمشیدی، پلاک ۸",
+    "sellerPhone": "۰۹۹۱۲۸۰۳۳۹۰",
+    "image": "https://oss.sazito.com/apiuploads/cheshmakcosmetics34/uploads/image/rootimage/220/ae9e6bd5f63c1425a76a2fd37f64fa48.jpg",
+    "note": "شامپوی بدون سولفات با آرگان و کراتین برای موهای خشک و آسیب‌دیده."
+  },
+  {
+    "name": "ماسک مو کراتین و آرگان بیوکسین",
+    "category": "مراقبت از مو",
+    "priceToman": 1190000,
+    "seller": "چشمک کازمتیک",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "تهران، خیابان رجایی جنوب، ۱۳ آبان، خیابان جمشیدی، پلاک ۸",
+    "sellerPhone": "۰۹۹۱۲۸۰۳۳۹۰",
+    "image": "https://oss.sazito.com/apiuploads/cheshmakcosmetics34/uploads/image/rootimage/1326/b8c98be1413ccf7d9ce46eb859577a8c.jpeg",
+    "note": "ماسک ترمیم‌کننده برای موهای وز و رنگ‌شده."
+  },
+  {
+    "name": "اسپری محافظ حرارتی مو فولیکا مدل Heat Primer حجم ۲۰۰ میلی‌لیتر",
+    "category": "مراقبت از مو",
+    "priceToman": 742000,
+    "seller": "آبرنگ بیوتی",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "شیراز، بلوار زند، نبش خیابان انوری، مجتمع تجاری بحرین، طبقه زیرزمین",
+    "sellerPhone": "۰۹۱۷۴۲۵۵۴۴۹",
+    "image": "https://abrangbeauty.ir/wp-content/uploads/2026/10/cb7ef06fed201892c05d95c556b2dd7e88c94872_1621754849.webp",
+    "note": "از مو در برابر حرارت سشوار و اتو مو محافظت می‌کند."
+  },
+  {
+    "name": "سرم دور چشم راکوتن مدل ۰۱ حجم ۱۵ میلی‌لیتر",
+    "category": "مراقبت از پوست",
+    "priceToman": 353000,
+    "seller": "آبرنگ بیوتی",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "شیراز، بلوار زند، نبش خیابان انوری، مجتمع تجاری بحرین، طبقه زیرزمین",
+    "sellerPhone": "۰۹۱۷۴۲۵۵۴۴۹",
+    "image": "https://abrangbeauty.ir/wp-content/uploads/2026/10/a30b6140e7a1a3da850f5648e4a8cd61f10f407d_1786372582.webp",
+    "note": "برای کاهش پف و تیرگی دور چشم."
+  },
+  {
+    "name": "کرم مرطوب‌کننده سیوند مدل اوره و اوسرین ۲۰ درصد حجم ۱۵۰ میلی‌لیتر",
+    "category": "مراقبت از پوست",
+    "priceToman": 420000,
+    "seller": "آبرنگ بیوتی",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "شیراز، بلوار زند، نبش خیابان انوری، مجتمع تجاری بحرین، طبقه زیرزمین",
+    "sellerPhone": "۰۹۱۷۴۲۵۵۴۴۹",
+    "image": "https://abrangbeauty.ir/wp-content/uploads/2026/10/b2295ae6173112a4c91a943764d5c8950008ea08_1754254040.webp",
+    "note": "آبرسان قوی برای پوست‌های بسیار خشک."
+  },
+  {
+    "name": "عطر کالوین کلین ایفوریا",
+    "category": "عطر زنانه",
+    "priceToman": 1184000,
+    "seller": "آقای عطر",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "مشهد، نبش ابوذر غفاری ۳۱، ساختمان آدرینا، طبقه اول",
+    "sellerPhone": "۰۹۳۰۸۳۰۵۹۴۹",
+    "image": "https://mr-perfume.ir/wp-content/uploads/2022/04/Kalvin-Klein-Euphoria.webp",
+    "note": "رایحه میوه‌ای و شیرین با ماندگاری خوب."
+  },
+  {
+    "name": "عطر ژان پل گوتیه له میل الکسیر",
     "category": "عطر مردانه",
-    "priceToman": 327800,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال توسط فروشنده",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/da4deab8db00542b2652b4e29bf076ea4e90790c_1664628151.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "رایحه‌ای کلاسیک و مردانه برای استفاده روزمره."
+    "priceToman": 1920000,
+    "seller": "آقای عطر",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "مشهد، نبش ابوذر غفاری ۳۱، ساختمان آدرینا، طبقه اول",
+    "sellerPhone": "۰۹۳۰۸۳۰۵۹۴۹",
+    "image": "https://mr-perfume.ir/wp-content/uploads/2025/02/Jean-Paul-Gaultier-Le-Male-Elixir.webp",
+    "note": "رایحه گرم و شیرین، مناسب شب‌های سرد."
   },
   {
-    "name": "ادو پرفیوم زنانه لانکوم مدل La Vie Est Belle حجم ۱۰۰ میلی‌لیتر",
+    "name": "عطر زنانه گل سفید و وانیل ادوپرفیوم ۷۵ میل",
     "category": "عطر زنانه",
-    "priceToman": 3367481,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال از انبار دیجی‌کالا",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/cecb2fdfa1bf3e806cd4a311915f3f6245ec7741_1788942513.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "از معروف‌ترین عطرهای زنانه جهان با رایحه شیرین و گلی."
+    "priceToman": 2890000,
+    "seller": "اردلان پرفیوم",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "فارس، مرودشت، خیابان انقلاب، مجتمع تجاری شاپرک",
+    "sellerPhone": "۰۹۳۳۴۳۲۱۴۵۵",
+    "image": "https://ardalanperfume.ir/wp-content/uploads/2026/09/discovery-women.jpg",
+    "note": "رایحه لطیف گلی و وانیلی برای استفاده روزمره."
   },
   {
-    "name": "سرم جوانساز پوست اِوِلین مِیو مدل 5solutin حجم ۵۰ میلی‌لیتر",
-    "category": "مراقبت از پوست",
-    "priceToman": 1191920,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال توسط فروشنده",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/0a5edaa117ebe5f51189111160239cc521eecef5_1784743197.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "سرم ضدچین‌وچروک برای شاداب‌تر شدن پوست."
-  },
-  {
-    "name": "ادو پرفیوم مردانه ربانی مدل Limited حجم ۱۰۰ میلی‌لیتر",
+    "name": "ادکلن مردانه چوب و مرکبات ادوپرفیوم ۱۰۰ میل",
     "category": "عطر مردانه",
-    "priceToman": 488000,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال از انبار دیجی‌کالا",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/7744dceee095e39dcfd795e839beaaa7593225d8_1788950694.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "رایحه گرم و ماندگار، مناسب شب‌های سرد."
+    "priceToman": 3450000,
+    "seller": "اردلان پرفیوم",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "فارس، مرودشت، خیابان انقلاب، مجتمع تجاری شاپرک",
+    "sellerPhone": "۰۹۳۳۴۳۲۱۴۵۵",
+    "image": "https://ardalanperfume.ir/wp-content/uploads/2026/09/discovery-men.jpg",
+    "note": "ترکیب تازه مرکبات با چوب، مناسب محل کار."
   },
   {
-    "name": "سرم روشن‌کننده و سفت‌کننده صورت پرایم مدل ویتامین سی حجم ۳۰ میلی‌لیتر",
-    "category": "مراقبت از پوست",
-    "priceToman": 136000,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال توسط فروشنده",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/6d6ed2d782d2d50ba87aa8771c959bba41a4c7fa_1786100272.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "برای روشن‌تر شدن پوست و رفع لک."
-  },
-  {
-    "name": "ادو پرفیوم زنانه ژک ساف مدل Sweet Love حجم ۱۰۰ میلی‌لیتر",
+    "name": "عطر لوکس کهربا و وانیل ادوپرفیوم ۱۰۰ میل",
     "category": "عطر زنانه",
-    "priceToman": 271924,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال توسط فروشنده",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/31ae1bd8c0c2b0eac29b89a77f0723e5f34e9d09_1788947784.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "رایحه شیرین و دخترانه با ماندگاری خوب."
+    "priceToman": 7120000,
+    "seller": "اردلان پرفیوم",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "فارس، مرودشت، خیابان انقلاب، مجتمع تجاری شاپرک",
+    "sellerPhone": "۰۹۳۳۴۳۲۱۴۵۵",
+    "image": "https://ardalanperfume.ir/wp-content/uploads/2026/09/discovery-luxury.jpg",
+    "note": "رایحه گرم و ماندگار برای مهمانی‌های شب."
   },
   {
-    "name": "رژ لب جامد پیپا شماره ۴۳۰",
-    "category": "آرایشی",
-    "priceToman": 382800,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال از انبار دیجی‌کالا",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/602ef4a44260082f23709ec6b369e159aa49c582_1667060411.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "رنگ ثابت و بافت مخملی برای مهمانی."
+    "name": "عطر یونیسکس مرکبات و مُشک ادوپرفیوم ۵۰ میل",
+    "category": "عطر یونیسکس",
+    "priceToman": 2590000,
+    "seller": "اردلان پرفیوم",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "فارس، مرودشت، خیابان انقلاب، مجتمع تجاری شاپرک",
+    "sellerPhone": "۰۹۳۳۴۳۲۱۴۵۵",
+    "image": "https://ardalanperfume.ir/wp-content/uploads/2026/09/discovery-unisex.jpg",
+    "note": "رایحه‌ای تمیز و خنک، مناسب زن و مرد."
   },
   {
-    "name": "کرم آبرسان صورت و بدن اورند مدل ULTRA LITE حجم ۲۵۰ میلی‌لیتر",
+    "name": "بالم چندکاره حجم‌دهنده و آبرسان مدیکیوب ۱۰ گرم",
     "category": "مراقبت از پوست",
-    "priceToman": 97960,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال از انبار دیجی‌کالا",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/08883d4f6e3ef988c55a2bc9cfd322cc92a6250d_1796937209.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "کرم سبک و جذب‌شونده برای انواع پوست."
+    "priceToman": 4450000,
+    "seller": "اصل از ما",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "تهران، بازار بزرگ",
+    "sellerPhone": "۰۹۹۱۰۴۵۳۶۶۵",
+    "image": "https://aslazma.ir/wp-content/uploads/2026/11/aslazma-medicube-balm.jpg",
+    "note": "بالم کره‌ای برای آبرسانی و شادابی پوست."
   },
   {
-    "name": "سفارشی ادوپرفیوم زنانه والایا مدل مارلی حجم ۷۵ میلی‌لیتر",
+    "name": "کرم جوانساز نامبوزین حاوی NAD و طلای ۲۴ عیار ۵۰ میل",
+    "category": "مراقبت از پوست",
+    "priceToman": 5150000,
+    "seller": "اصل از ما",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "تهران، بازار بزرگ",
+    "sellerPhone": "۰۹۹۱۰۴۵۳۶۶۵",
+    "image": "https://aslazma.ir/wp-content/uploads/2026/11/aslazma-numbuzin-gold-3d-firming-cream.jpg",
+    "note": "کرم ضدچین‌وچروک و سفت‌کننده پوست."
+  },
+  {
+    "name": "اسپری ضد آفتاب و فیکساتور آرایش نامبوزین SPF50 حجم ۵۰ میل",
+    "category": "ضد آفتاب",
+    "priceToman": 4150000,
+    "seller": "اصل از ما",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "تهران، بازار بزرگ",
+    "sellerPhone": "۰۹۹۱۰۴۵۳۶۶۵",
+    "image": "https://aslazma.ir/wp-content/uploads/2026/11/aslazma-numbuzin-pdrn-sun-spray.jpg",
+    "note": "ضد آفتاب رنگی مناسب پوست چرب."
+  },
+  {
+    "name": "عطر ویکتوریا سکرت بامبشل لوکس",
     "category": "عطر زنانه",
-    "priceToman": 770000,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال از انبار دیجی‌کالا",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/a67621543dbaf7f5e48b6ded1e6c8fb7517bd790_1701000526.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "رایحه لطیف و زنانه با الهام از عطرهای لوکس."
-  },
-  {
-    "name": "رژ لب جامد سالوته پرو شماره ۹۱۵",
-    "category": "آرایشی",
-    "priceToman": 92800,
-    "seller": "دیجی‌کالا",
-    "shipping": "ارسال توسط فروشنده",
-    "image": "https://dkstatics-public.digikala.com/digikala-products/c8ca393bd74d39b9084f70614a2887656c43dfff_1737362392.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90",
-    "note": "رژ لب مات با رنگ گرم و روزمره."
+    "priceToman": 1300000,
+    "seller": "ویراد پرفیوم",
+    "shipping": "ارسال به سراسر ایران",
+    "sellerAddress": "تهران، چهارراه ابوسعید، خیابان عدالت‌خواه، کوچه اکبری، برج آرتمیس",
+    "sellerPhone": "۰۹۹۰۹۳۹۵۱۲۶",
+    "image": "https://viradperfume.ir/products/victorias-secret-bombshell-luxe/opengraph-image?10d9ab994c8644f7",
+    "note": "رایحه شیرین و جذاب از برند ویکتوریا سکرت."
   }
 ]
