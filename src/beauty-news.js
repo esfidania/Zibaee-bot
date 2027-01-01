@@ -259,7 +259,9 @@ export function buildNewsPost(item) {
   lines.push(
     `📅 ${escapeHtml(formatDate(item.date))} | 🌐 منبع: ${escapeHtml(item.source)}`,
     "",
-    health ? "#سلامت #تندرستی" : "#زیبایی #پوست_و_مو"
+    health ? "#سلامت #تندرستی" : "#زیبایی #پوست_و_مو",
+    "",
+    "📣 کانال ما: @salamatiVA2zibaee"
   );
   return lines.join("\n");
 }
