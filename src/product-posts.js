@@ -8,6 +8,8 @@ import { sendMoviePost, verifyBot, verifyChannel } from "./telegram.js";
 const PRODUCTS_FILE = resolve(process.cwd(), "src/products.json");
 const STATE_FILE = "data/product-state.json";
 const faNum = (n) => Number(n).toLocaleString("fa-IR");
+const DIGIKALA_ADDRESS = "تهران، خیابان گاندی جنوبی، نبش خیابان ۲۱، پلاک ۲۸";
+const DIGIKALA_PHONE = "۰۲۱-۶۱۹۳۰۰۰۰ (۲۴ ساعته، ۷ روز هفته)";
 
 export function loadProducts() {
   return JSON.parse(readFileSync(PRODUCTS_FILE, "utf8"));
@@ -22,6 +24,8 @@ export function buildProductCaption(product) {
     `🏷 <b>دسته:</b> ${escapeHtml(product.category)}`,
     `💰 <b>قیمت:</b> ${faNum(product.priceToman)} تومان`,
     `🏪 <b>فروشنده:</b> ${escapeHtml(product.seller)} (${escapeHtml(product.shipping || "داخل ایران")})`,
+    `📍 <b>آدرس:</b> ${escapeHtml(product.sellerAddress || DIGIKALA_ADDRESS)}`,
+    `📞 <b>تماس:</b> ${escapeHtml(product.sellerPhone || DIGIKALA_PHONE)}`,
   ];
   if (product.note) lines.push("", `📝 ${escapeHtml(product.note)}`);
   lines.push("", "⚠️ قیمت ممکن است تغییر کند.", "", "#پیشنهاد_خرید #زیبایی");
