@@ -14,7 +14,21 @@ const FEEDS = [
   { name: "Prevention", url: "https://www.prevention.com/rss/all.xml", topic: "health" },
   { name: "Healthline", url: "https://www.healthline.com/rss/health-news", topic: "health" },
   { name: "سلامت نیوز", url: "https://www.salamatnews.com/rss", topic: "health", persian: true },
+  { name: "سالمتی‌نیوز", url: "https://salamatinews.com/rss", topic: "health", persian: true, autoTopic: true },
+  { name: "دیجی‌کالا مگ", url: "https://mag.digikala.com/feed", topic: "beauty", persian: true, autoTopic: true, titleOnly: true, general: true },
+  { name: "نمناک", url: "https://namnak.com/rss", topic: "beauty", persian: true, autoTopic: true, titleOnly: true, general: true },
+  { name: "ایرنا", url: "https://www.irna.ir/rss", topic: "health", persian: true, autoTopic: true, titleOnly: true, general: true },
+  { name: "همشهری آنلاین", url: "https://www.hamshahrionline.ir/rss", topic: "health", persian: true, autoTopic: true, titleOnly: true, general: true },
+  { name: "باشگاه خبرنگاران", url: "https://www.yjc.ir/fa/rss/allnews", topic: "health", persian: true, autoTopic: true, titleOnly: true, general: true },
+  { name: "تابناک", url: "https://www.tabnak.ir/fa/rss/allnews", topic: "health", persian: true, autoTopic: true, titleOnly: true, general: true },
 ];
+
+// مجلهٔ خانومی فید RSS ندارد؛ آخرین مقاله‌ها را از نقشهٔ سایت می‌خوانیم.
+const KHANOUMI_SITEMAPS = [
+  "https://www.khanoumi.com/blog/post-sitemap2.xml",
+  "https://www.khanoumi.com/blog/post-sitemap.xml",
+];
+const BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
 
 const DATA_FILE = "data/beauty-posted.json";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -48,18 +62,26 @@ function tag(item, name) {
 
 const BEAUTY_WORDS = /beaut|skin|hair|makeup|make-up|nail|perfume|fragrance|cosmetic|serum|sunscreen|spf|lipstick|mascara|brow|lash|acne|retinol|dermatolog|salon|collagen|cleanser|moisturi|anti-aging|antiaging|wrinkle|pdrn|scalp|blush|foundation|concealer|facial|laser|botox|filler|glow|wellness|self-care/i;
 const HEALTH_WORDS = /health|disease|symptom|doctor|cancer|diabetes|heart|blood pressure|sleep|diet|nutrition|weight loss|fitness|exercise|mental health|anxiety|depression|immune|vaccine|medicine|drug|pain|brain|pregnan|menopausal|vitamin|hormone|thyroid|cholesterol|stroke|allerg|infection|surgery|therapy|hospital|kidney|liver|lung|bone|dental/i;
-const FA_BEAUTY_WORDS = /زیبایی|زیبائی|پوست|رنگ مو|کاشت مو|ریزش مو|موی|آرایش|ناخن|عطر|ادکلن|کرم|ماسک|ضدآفتاب|بوتاکس|لیزر|ژل|کلاژن|مراقبت|پیلینگ|میکاپ|رژ لب|خط چشم|سرم|شامپو|موخوره|سفیدکننده|لک صورت|جوانسازی|فیلر|عمل بینی|کراتین|تتو/;
-const FA_HEALTH_WORDS = /سلامت|درمان|بیماری|پزشک|دارو|تغذیه|خواب|ورزش|قلب|دیابت|سرطان|کلیه|کبد|ریه|معده|روده|استخوان|دندان|چشم|سردرد|میگرن|اضطراب|افسردگی|ویتامین|هورمون|تیروئید|بارداری|یائسگی|زایمان|جراحی|واکسن|عفونت|آلرژی|فشار خون|چربی خون|لاغری|رژیم|کاهش وزن|سیستم ایمنی|مغز|اعصاب|روان|پیری|آلزایمر|ام‌اس|ویروس|آنفلوآنزا|کرونا/;
+const FA_BOUND = "(?<![\\u0600-\\u06FF\\u200c])";
+const FA_END = "(?![\\u0600-\\u06FF\\u200c])";
+const faRe = (words) => new RegExp(`${FA_BOUND}(?:${words})${FA_END}`);
+const FA_BEAUTY_WORDS = faRe("زیبایی|زیبائی|پوست|پوستی|رنگ مو|کاشت مو|ریزش مو|موی|موها|موهای|آرایش|آرایشی|آرایشگاه|ناخن|عطر|ادکلن|کرم|ماسک|ضدآفتاب|بوتاکس|لیزر|ژل|کلاژن|مراقبت|پیلینگ|میکاپ|رژ لب|خط چشم|سرم|شامپو|موخوره|سفیدکننده|لک صورت|جوانسازی|فیلر|عمل بینی|کراتین|تتو");
+const FA_HEALTH_WORDS = faRe("سلامت|سلامتی|درمان|درمانی|بیماری|پزشک|پزشکی|دارو|تغذیه|خواب|ورزش|قلب|دیابت|سرطان|کلیه|کبد|ریه|معده|روده|استخوان|دندان|دندانپزشکی|چشم|سردرد|میگرن|اضطراب|افسردگی|ویتامین|هورمون|تیروئید|بارداری|یائسگی|زایمان|جراحی|واکسن|عفونت|آلرژی|فشار خون|چربی خون|لاغری|رژیم|کاهش وزن|سیستم ایمنی|مغز|اعصاب|روان|پیری|آلزایمر|ام‌اس|ام اس|ویروس|آنفلوآنزا|کرونا|مفصل|قرص|مکمل|پروتئین|کالری|یبوست|خستگی|استرس|آکنه|جوش");
+// برای فیدهای خبری عمومی، فقط واژه‌های دقیق و مرتبط با سلامت یا زیبایی قبول می‌شود.
+const GENERAL_BEAUTY_WORDS = faRe("زیبایی|زیبائی|آرایشی|آرایشگاه|آرایش صورت|آرایش عروس|لوازم آرایش|پوست|پوستی|موی|موها|موهای|ناخن|کاشت ناخن|ابرو|مژه|عطر|ادکلن|ضدآفتاب|بوتاکس|لیزر|میکاپ|شامپو|جوانسازی|کاشت مو|ریزش مو|رنگ مو|عمل بینی|محصولات بهداشتی|بهداشتی");
+const GENERAL_HEALTH_WORDS = faRe("سلامت|سلامتی|بیماری|پزشک|پزشکی|پزشکان|بیمارستان|پرستار|دارو|درمان|درمانی|تغذیه|دیابت|سرطان|واکسن|ویروس|آنفلوآنزا|کرونا|قلب|فشار خون|چربی خون|کلسترول|کلیه|کبد|رژیم|لاغری|کاهش وزن|ورزش|خواب|افسردگی|اضطراب|بارداری|زایمان|ویتامین|مکمل|هورمون|تیروئید|دندان|دندانپزشکی|چشم|شنوایی|مغز|اعصاب|آلرژی|عفونت|جراحی|سکته|آلزایمر|ام اس|بهداشت|ژنتیک");
 
 function hasPersian(text) {
   return /[\u0600-\u06FF]/.test(String(text || ""));
 }
 
-function detectTopic(item) {
+function detectTopic(item, general = false) {
   const text = `${item.title} ${item.summary}`;
   if (hasPersian(text)) {
-    if (FA_BEAUTY_WORDS.test(text)) return "beauty";
-    if (FA_HEALTH_WORDS.test(text)) return "health";
+    const beautyRe = general ? GENERAL_BEAUTY_WORDS : FA_BEAUTY_WORDS;
+    const healthRe = general ? GENERAL_HEALTH_WORDS : FA_HEALTH_WORDS;
+    if (beautyRe.test(text)) return "beauty";
+    if (healthRe.test(text)) return "health";
     return null;
   }
   if (BEAUTY_WORDS.test(text)) return "beauty";
@@ -67,7 +89,7 @@ function detectTopic(item) {
   return null;
 }
 
-export function parseFeed(xml, feedName, feedTopic) {
+export function parseFeed(xml, feedName, feedTopic, opts = {}) {
   const items = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/gi)].map((m) => m[1]);
   return items
     .map((item) => ({
@@ -77,21 +99,73 @@ export function parseFeed(xml, feedName, feedTopic) {
       date: new Date(tag(item, "pubDate") || tag(item, "dc:date")),
       source: feedName,
       feedTopic: feedTopic || "beauty",
+      autoTopic: Boolean(opts.autoTopic),
+      titleOnly: Boolean(opts.titleOnly),
+      general: Boolean(opts.general),
     }))
     .filter((e) => e.title && e.link && !Number.isNaN(e.date.getTime()));
 }
 
+async function fetchKhanoumi(days) {
+  const cutoff = Date.now() - days * 24 * 60 * 60 * 1000;
+  let entries = [];
+  for (const sitemap of KHANOUMI_SITEMAPS) {
+    const res = await fetch(sitemap, {
+      headers: { "User-Agent": BROWSER_UA },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) continue;
+    const xml = await res.text();
+    entries = [...xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)]
+      .map((m) => ({ link: m[1].trim(), date: new Date(m[2].trim()) }))
+      .filter((e) => e.link && !Number.isNaN(e.date.getTime()) && e.date.getTime() >= cutoff);
+    if (entries.length) break;
+  }
+  entries.sort((a, b) => b.date - a.date);
+  const posts = await Promise.allSettled(
+    entries.slice(0, 8).map(async (entry) => {
+      const res = await fetch(entry.link, {
+        headers: { "User-Agent": BROWSER_UA },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const html = await res.text();
+      const meta = (name) => {
+        const m = html.match(new RegExp(`<meta[^>]+(?:name|property)=["']${name}["'][^>]+content=["']([^"']+)["']`, "i"));
+        return m ? decodeEntities(m[1]).trim() : "";
+      };
+      const titleTag = html.match(/<title[^>]*>([^<]+)<\/title>/i);
+      const title = stripHtml(meta("og:title") || (titleTag ? titleTag[1] : ""));
+      const summary = stripHtml(meta("og:description") || meta("description")).slice(0, 400);
+      if (!title) throw new Error("no title");
+      return {
+        title,
+        link: entry.link,
+        summary,
+        date: entry.date,
+        source: "خانومی",
+        feedTopic: "beauty",
+        autoTopic: true,
+        titleOnly: false,
+        general: false,
+      };
+    })
+  );
+  return posts.filter((p) => p.status === "fulfilled").map((p) => p.value);
+}
+
 export async function fetchBeautyNews({ days = 7, limit = 5 } = {}) {
-  const results = await Promise.allSettled(
-    FEEDS.map(async (feed) => {
+  const results = await Promise.allSettled([
+    ...FEEDS.map(async (feed) => {
       const res = await fetch(feed.url, {
         headers: { "User-Agent": "Mozilla/5.0 (compatible; BeautyNewsBot/1.0)", Accept: "application/rss+xml, application/xml, text/xml" },
         signal: AbortSignal.timeout(15000),
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return parseFeed(await res.text(), feed.name, feed.topic);
-    })
-  );
+      return parseFeed(await res.text(), feed.name, feed.topic, feed);
+    }),
+    fetchKhanoumi(days),
+  ]);
 
   const cutoff = Date.now() - days * 24 * 60 * 60 * 1000;
   const seen = new Set();
@@ -103,9 +177,9 @@ export async function fetchBeautyNews({ days = 7, limit = 5 } = {}) {
     }
     for (const item of r.value) {
       if (item.date.getTime() < cutoff) continue;
-      const topic = detectTopic(item);
+      const topic = detectTopic(item.titleOnly ? { ...item, summary: "" } : item, item.general);
       if (!topic) continue;
-      item.topic = item.feedTopic === "health" ? "health" : "beauty";
+      item.topic = item.feedTopic === "health" && !item.autoTopic ? "health" : topic;
       const key = item.link.split("?")[0];
       if (seen.has(key)) continue;
       seen.add(key);

@@ -51,7 +51,7 @@ npm run beauty:dry-run               # نمایش خبرهای ۷ روز اخی�
 npm run beauty -- --days 3 --limit 5 # ارسال خبرهای ۳ روز اخیر به کانال
 ```
 
-خبرهای ارسال‌شده در `data/beauty-posted.json` ذخیره می‌شوند و دوباره فرستاده نمی‌شوند. منبع‌ها: Allure، WWD Beauty، Cosmetics Business، Refinery29، Glamour، Elle، Harper's Bazaar، Prevention، Healthline و سلامت نیوز. عنوان و خلاصه هر خبر قبل از ارسال به فارسی ترجمه می‌شود و پست بدون لینک فرستاده می‌شود.
+خبرهای ارسال‌شده در `data/beauty-posted.json` ذخیره می‌شوند و دوباره فرستاده نمی‌شوند. منبع‌ها: Allure، WWD Beauty، Cosmetics Business، Refinery29، Glamour، Elle، Harper's Bazaar، Prevention، Healthline، سلامت نیوز، سالمتی‌نیوز (salamatinews.com)، دیجی‌کالا مگ، نمناک، ایرنا، همشهری آنلاین، باشگاه خبرنگاران و تابناک. مجلهٔ خانومی (khanoumi.com/blog) فید RSS ندارد و مقاله‌های تازه‌اش از نقشهٔ سایت خوانده می‌شود. عنوان و خلاصه هر خبر انگلیسی به فارسی ترجمه می‌شود. خبرهای فارسی بدون ترجمه و بدون لینک فرستاده می‌شوند.
 
 ## زمان‌بند خودکار و پست محصول
 
